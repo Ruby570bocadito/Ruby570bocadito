@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1100&color=7978FF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Rafael+%E2%80%94+aka+Ruby+%F0%9F%91%8B%3BCybersecurity+Student%3BSOC+%C2%B7+Blue+Team%3BDetection+Engineering%3BBuilding+FriendlyPear+%40+Meta+AI+Hackathon%3BI+learn+by+building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1100&color=7978FF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Rafael+%E2%80%94+aka+Ruby+%F0%9F%91%8B%3BCybersecurity+Student%3BSOC+%C2%B7+Blue+Team%3BDetection+Engineering%3B2nd+place+%2B+Best+AI+Agent+%40+Global+AI+Builder%27s+Challenge%3BI+learn+by+building." alt="Typing SVG" />
 
 <a href="https://ruby570bocadito.github.io">
   <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-ruby570bocadito.github.io-4649FF?style=for-the-badge&labelColor=0d0d1a" alt="Portfolio" />
@@ -32,11 +32,18 @@ I'm currently studying **Systems and Microcomputer Networks (SMR)** and working 
 
 ---
 
-### 🏆 Right now
+### 🏆 Hackathons 2026 — seven in seven weeks
 
-<table>
-<tr><td align="center" width="140"><b>🍐 FriendlyPear</b><br/><sub>Meta Global AI<br/>Developer Hackathon</sub></td><td>I'm competing in the <b>Meta Global AI Developer Hackathon</b> (Indie track · <i>Build for Your World</i>) with <b>FriendlyPear</b>: an <b>AI voice agent that protects older adults from scams</b> and keeps their family in the loop. Peri, a friendly clay pear living in your phone, checks SMS, WhatsApp and email on-device, flags stranger calls, and asks a guardian before money moves. Six Meta models with one job each · Kotlin / Android · <b>91 % of 200 unseen scams flagged with 4 % false alarms</b>.</td><td><a href="https://github.com/Ruby570bocadito/FriendlyPear">💻</a></td></tr>
-</table>
+| | Project | Hackathon | Result | Links |
+|---|---|---|---|---|
+| 👻 | **Ghostrun** — AI ghost players playtest your web game and show where real players will get stuck | Global AI Builder's Challenge · Nov 2026 | 🥈 **2nd place overall** · 🤖 **Best AI Agent** | [▶ Video](https://youtu.be/ibNYpprsoWI) · [Demo](https://huggingface.co/spaces/Ruby570/ghostrun) · [Code](https://github.com/Ruby570bocadito/ghostrun) |
+| 🐙 | **Tinta** — a two-minute finger-writing check that screens for Alzheimer's, and says when it cannot tell | Veritas AI High School Hackathon · Nov 2026 | 🏅 **Honorable Mention** · $1,500 scholarship (1,000+ projects, 75+ countries) | [▶ Video](https://youtu.be/wcvMvbPzyQg) · [Try it](https://ruby570bocadito.github.io/Tinta-Veritas-AI-Hackaton/) · [Code](https://github.com/Ruby570bocadito/Tinta-Veritas-AI-Hackaton) |
+| 🔗 | **Lapsed** — usaid.gov links whose domains lapsed and now serve gambling: 50 of 820 lapsed, 9 serve gambling | Blind Spot · Dec 2026 | Submitted | [▶ Video](https://youtu.be/Ad6YvAR3mbo) · [Site](https://ruby570bocadito.github.io/lapsed/) · [Code](https://github.com/Ruby570bocadito/lapsed) |
+| ✉️ | **Errata** — an app that knows your wrong answer before you write it, and shows your bug as code | Ryze Hacks · Dec 2026 | Submitted | [▶ Video](https://youtu.be/lGfQpL4aVEo) · [Try it](https://errata-two.vercel.app) · [Code](https://github.com/Ruby570bocadito/errata) |
+| 🎭 | **Throwaway** — before you post anonymously, let an AI try to unmask you (Gemini Nano + Firebase AI Logic) | Firebase Hybrid AI Hackathon · Nov 2026 | Submitted | [▶ Video](https://youtu.be/g9BGaIio3pU) · [Live](https://throwaway-hybrid.web.app) · [Code](https://github.com/Ruby570bocadito/throwaway) |
+| 🍐 | **FriendlyPear** — an Android voice agent that protects older adults from scams: 91 % of 200 unseen scams flagged, 4 % false alarms | Meta Global AI Developer Hackathon · Oct 2026 | Submitted | [▶ Video](https://youtu.be/RylxfEh_EoI) · [Site](https://ruby570bocadito.github.io/FriendlyPear/) · [Code](https://github.com/Ruby570bocadito/FriendlyPear) |
+
+Plus the Megahackatón Generación FP (Diverxia, Nov 2026). Every time the same recipe: a real problem, little time, a demo that works and honest numbers. All videos: [youtube.com/@meetperi](https://www.youtube.com/@meetperi).
 
 ---
 
@@ -45,10 +52,11 @@ I'm currently studying **Systems and Microcomputer Networks (SMR)** and working 
 <table>
 <tr><td align="center"><b>🐻 bluetardigrade</b></td><td><b>Self-hosted SOC for Windows endpoints</b> — Rust ETW sensor, single-binary Go detection engine, live Next.js console. <b>125 rules mapped to MITRE ATT&CK</b>, kill-chain correlation, host risk scoring, forensic bundle per alert, incidents, response and on-call from your phone.</td><td><a href="https://github.com/Ruby570bocadito/bluetardigrade">💻</a></td></tr>
 <tr><td align="center"><b>🦈 SOC SHARK</b></td><td><b>Your network, explained in plain language</b> — a friendly Wireshark alternative for SOC analysts, in Rust. Conversations instead of packets, alerts grouped into stories with <i>what to do</i> and the ATT&CK technique, live capture on Windows / Linux / macOS.</td><td><a href="https://github.com/Ruby570bocadito/soc-shark">💻</a></td></tr>
-<tr><td align="center"><b>🔬 Forense-Framework</b></td><td><b>Windows-centric digital forensics framework</b> — case management, verifiable chain of custody, disk images & VSS, RAM, 20+ artifact modules, Sigma & YARA, super-timeline, ATT&CK incident narrative, STIX 2.1 and expert reports (ES/EN).</td><td><a href="https://github.com/Ruby570bocadito/Forense-Framework">💻</a></td></tr>
+<tr><td align="center"><b>🔬 Sabueso</b></td><td><b>Windows forensics for expert witnesses</b> — case management, verifiable chain of custody, disk images & VSS, RAM, 20+ artifact modules, Sigma & YARA, super-timeline, ATT&CK incident narrative, STIX 2.1 and expert reports (ES/EN).</td><td><a href="https://github.com/Ruby570bocadito/Sabueso-Framework">💻</a></td></tr>
 <tr><td align="center"><b>🧬 ttpblast</b></td><td><b>BLAST for endpoint telemetry</b> in Rust — finds <b>variants</b> of a known attack chain in Sysmon events using bioinformatics-style local alignment, and tells you with an <b>E-value</b> (Karlin-Altschul) whether the match is chance. Catches what exact EQL-style sequences miss: swapped techniques, extra steps, half-finished chains. <i>Research demo, v0.1.</i></td><td><a href="https://github.com/Ruby570bocadito/ttpblast">💻</a></td></tr>
-<tr><td align="center"><b>🏰 Bastion</b></td><td><b>Audit & hardening for Windows, Windows Server and Linux</b> in Go — 155 controls, posture score mapped to ATT&CK, safe hardening with snapshot & automatic rollback, attack-surface view, CI/CD-ready.</td><td><a href="https://github.com/Ruby570bocadito/best-harden">💻</a></td></tr>
+<tr><td align="center"><b>🏰 Adarve</b></td><td><b>Audit & hardening for Windows, Windows Server and Linux</b> in Go (formerly Bastion) — 161 controls, posture score mapped to ATT&CK, safe hardening with snapshot & automatic rollback, attack-surface view, CI/CD-ready.</td><td><a href="https://github.com/Ruby570bocadito/Advare">💻</a></td></tr>
 <tr><td align="center"><b>⚔️ area·ai</b></td><td><b>Red vs Blue AI agent laboratory</b> — AI agents attack and defend a real localhost lab, BLUE detects, patches and hunts, and both sides learn campaign after campaign. <i>514 tests.</i></td><td><a href="https://github.com/Ruby570bocadito/area-ai">💻</a></td></tr>
+<tr><td align="center"><b>🕵️ rastro</b></td><td><b>Phishing campaign investigation from public sources</b> — paste a phishing link and watch the campaign unfold: sibling domains, the crew's time zone, a pattern for its next domain and abuse-report drafts. Every deduction explained with its confidence.</td><td><a href="https://github.com/Ruby570bocadito/rastro">💻</a></td></tr>
 </table>
 
 <details>
@@ -56,10 +64,10 @@ I'm currently studying **Systems and Microcomputer Networks (SMR)** and working 
 <br/>
 
 <table>
-<tr><td align="center"><b>🤖 OrquestaRT</b></td><td>AI-assisted <b>Red Team orchestration platform</b> — LangGraph multi-agent graph, ROE guardrails, audit chain of custody. <i>587 tests.</i></td><td><a href="https://ruby570bocadito.github.io/#/project/orquestart">🌐</a> <a href="https://github.com/Ruby570bocadito/orquesta-rt">💻</a></td></tr>
-<tr><td align="center"><b>🌐 WorldC2</b></td><td><b>Command & Control platform</b> in Go — 5 transports with fallback, per-session ephemeral crypto, Vue operator console.</td><td><a href="https://ruby570bocadito.github.io/#/project/worldc2">🌐</a> <a href="https://github.com/Ruby570bocadito/WorldC2">💻</a></td></tr>
-<tr><td align="center"><b>🐝 HiveMind</b></td><td><b>Multi-agent autonomous swarm</b> in Rust — distributed consensus, 6 specialist agents, TUI.</td><td><a href="https://ruby570bocadito.github.io/#/project/hivemind">🌐</a> <a href="https://github.com/Ruby570bocadito/HiveMind">💻</a></td></tr>
-<tr><td align="center"><b>🪱 Wormy</b></td><td><b>ML-driven self-propagating worm</b> research — Double DQN + PER decides "which host next?", in isolated labs.</td><td><a href="https://ruby570bocadito.github.io/#/project/wormy">🌐</a> <a href="https://github.com/Ruby570bocadito/Wormy-Network-ML">💻</a></td></tr>
+<tr><td align="center"><b>🤖 OrquestaRT</b></td><td>AI-assisted <b>Red Team orchestration platform</b> — LangGraph multi-agent graph, ROE guardrails, audit chain of custody. <i>587 tests.</i></td><td><a href="https://github.com/Ruby570bocadito/orquesta-rt">💻</a></td></tr>
+<tr><td align="center"><b>🌐 WorldC2</b></td><td><b>Command & Control platform</b> in Go — 5 transports with fallback, per-session ephemeral crypto, Vue operator console.</td><td><a href="https://github.com/Ruby570bocadito/WorldC2">💻</a></td></tr>
+<tr><td align="center"><b>🐝 HiveMind</b></td><td><b>Multi-agent autonomous swarm</b> in Rust — distributed consensus, 6 specialist agents, TUI.</td><td><a href="https://github.com/Ruby570bocadito/HiveMind">💻</a></td></tr>
+<tr><td align="center"><b>🪱 Wormy</b></td><td><b>ML-driven self-propagating worm</b> research — Double DQN + PER decides "which host next?", in isolated labs.</td><td><a href="https://github.com/Ruby570bocadito/Wormy-Network-ML">💻</a></td></tr>
 <tr><td align="center"><b>🧠 charon</b></td><td><b>Kerberos protocol workbench</b> in Rust — own DER codec, crypto, ticket forging research.</td><td><a href="https://github.com/Ruby570bocadito/charon">💻</a></td></tr>
 <tr><td align="center"><b>👁️ OSINT-EYE</b></td><td><b>AI-powered attack surface intelligence</b> — OSINT & recon framework.</td><td><a href="https://github.com/Ruby570bocadito/OSINT-EYE">💻</a></td></tr>
 <tr><td align="center"><b>🔥 REDHAVOC</b></td><td><b>Red team framework</b> Metasploit-style in pure Python — 79 modules.</td><td><a href="https://github.com/Ruby570bocadito/REDHAVOC">💻</a></td></tr>
@@ -98,7 +106,7 @@ I'm currently studying **Systems and Microcomputer Networks (SMR)** and working 
 - 🔬 **Digital forensics (DFIR)**
 - 🌐 **Network traffic analysis**
 - 🧱 **Hardening & security posture**
-- 🤖 **AI for defense** — currently at the **Meta Global AI Developer Hackathon**
+- 🤖 **AI for defense** — on-device AI, AI agents and honest measurement
 
 ---
 
