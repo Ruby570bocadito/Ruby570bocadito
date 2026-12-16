@@ -91,7 +91,7 @@ Plus the Megahackatón Generación FP (Diverxia, Nov 2026). Every time the same 
     <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ruby570bocadito&theme=tokyonight" alt="Top languages" />
   </a>
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats" title="github-readme-streak-stats">
-    <img height="200" src="https://streak-stats.demolab.com?user=Ruby570bocadito&hide_border=true&bg_color=1a1b27&ring=7978FF&fire=C47AFF&currStreakLabel=bf91f3&currStreakNum=c0caf5&sideLabels=bf91f3&sideNums=c0caf5&dates=565f89&date_format=%5B%20Y.%20n.%20j%20%5D" alt="GitHub streak" />
+    <img height="200" src="https://streak-stats.demolab.com?user=Ruby570bocadito&hide_border=true&background=1A1B27&stroke=2E3149&ring=7978FF&fire=C47AFF&currStreakLabel=bf91f3&currStreakNum=c0caf5&sideLabels=bf91f3&sideNums=c0caf5&dates=9AA5CE&date_format=%5B%20Y.%20n.%20j%20%5D" alt="GitHub streak" />
   </a>
 </div>
 
